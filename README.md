@@ -1,5 +1,4 @@
-### Hey, I'm Ashish Patil
-- Full-Stack & AI Systems Engineer building **LLM runtime firewalls, agent security scanners, and developer tooling**.
+#### Hey, I'm Ashish Patil — building and exploring at the edge of AI 🧑🏻‍💻
 
 #### Building
 
