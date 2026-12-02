@@ -1,7 +1,13 @@
-#### Hey, I'm Ashish Patil — building and exploring at the edge of AI 🧑🏻‍💻
+<h3 align="center">
+  Hey, I'm Ashish Patil - building and exploring at the edge of AI 🧑🏻‍💻
+</h3>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ashp15205&show_icons=true&include_all_commits=true&title_color=7FFFD4&text_color=C9B8FF&icon_color=E056B6&bg_color=17152B&border_color=17152B" />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=ashp15205&show_icons=true&include_all_commits=true&title_color=7FFFD4&text_color=C9B8FF&icon_color=E056B6&bg_color=17152B&border_color=17152B&custom_title=Ashish's%20GitHub%20Stats"
+    alt="Ashish's GitHub Stats"
+  />
 </p>
 
 #### Building
