@@ -1,5 +1,9 @@
 #### Hey, I'm Ashish Patil — building and exploring at the edge of AI 🧑🏻‍💻
 
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ashp15205&show_icons=true&include_all_commits=true&title_color=7FFFD4&text_color=C9B8FF&icon_color=E056B6&bg_color=17152B&border_color=17152B" />
+</p>
+
 #### Building
 
 - **[Guardian-Runtime](https://github.com/ashp15205/guardian-runtime)** [![GitHub stars](https://img.shields.io/github/stars/ashp15205/guardian-runtime?style=flat&color=gold)](https://github.com/ashp15205/guardian-runtime) - Local-first FastAPI LLM runtime firewall and proxy ([docs](https://ashp15205.github.io/guardian-runtime/)) with **14,000+ PyPI downloads** cuts output token spend by 40–70% across OpenAI, Gemini, and Claude while blocking credential leaks and enforcing per-request FinOps budgets.
