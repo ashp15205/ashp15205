@@ -3,8 +3,8 @@
 </h3>
 
 <p align="center">
-  <img height="180" src="./profile/stats.svg" alt="Ashish's GitHub Stats" />
-  <img height="180" src="https://streak-stats.demolab.com?user=ashp15205&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="48%" src="./profile/stats.svg" alt="Ashish's GitHub Stats" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=ashp15205&hide_border=true&background=0d1117&ring=ff4d8d&fire=00f5d4&currStreakNum=ffffff&sideNums=e6edf3&currStreakLabel=ff4d8d&sideLabels=00f5d4&dates=8b949e" alt="GitHub Streak" />
 </p>
 
 #### Building
