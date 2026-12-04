@@ -3,11 +3,8 @@
 </h3>
 
 <p align="center">
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=ashp15205&show_icons=true&include_all_commits=true&title_color=7FFFD4&text_color=C9B8FF&icon_color=E056B6&bg_color=17152B&border_color=17152B&custom_title=Ashish's%20GitHub%20Stats"
-    alt="Ashish's GitHub Stats"
-  />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ashp15205&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ashish's GitHub Stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=ashp15205&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 #### Building
