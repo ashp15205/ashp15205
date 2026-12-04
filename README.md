@@ -3,7 +3,7 @@
 </h3>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ashp15205&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ashish's GitHub Stats" />
+  <img height="180" src="./profile/stats.svg" alt="Ashish's GitHub Stats" />
   <img height="180" src="https://streak-stats.demolab.com?user=ashp15205&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
