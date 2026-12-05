@@ -1,5 +1,5 @@
 <h3 align="center">
-  Hey, I'm Ashish Patil - building and exploring at the edge of AI 🧑🏻‍💻
+  Hey, I'm Ashish Patil - building and exploring at the edge of AI
 </h3>
 
 <p align="center">
