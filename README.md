@@ -1,7 +1,9 @@
 <h1 align="center">Ashish Patil</h1>
+<h3 align="center">Software Engineer | Full-Stack AI Developer</h3>
 
 <p align="center">
-  I build security tools for AI agents. After hours, I build Tokyo in the browser.
+  I build tools that secure AI agents before deployment and at runtime.<br>
+  I also build real-time web applications with React, Node.js and WebSockets.
 </p>
 
 <p align="center">
@@ -9,33 +11,16 @@
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/ashishpatil2005/">LinkedIn</a>
   &nbsp; · &nbsp;
-  <a href="https://ashp15205.github.io/guardian-runtime/">Guardian docs</a>
-</p>
 
-<table>
-<tr>
-<td width="42%">
-<a href="https://ash-in-shibuya.vercel.app/"><img src="https://ashp15205.github.io/portfolio/shibuya.jpg" width="100%" alt="Play Ash in Shibuya — Scramble Crossing at night"></a>
-</td>
-<td width="58%">
-<sub>渋谷 &nbsp; / &nbsp; TOKYO &nbsp; · &nbsp; 22:30</sub>
-<h3>Ash in Shibuya</h3>
-Walk across Scramble Crossing, catch the Yamanote Line or take a GT-R onto the expressway.
-<br><br>
-<code>Three.js</code> <code>TypeScript</code> <code>WebGL</code>
-<br><br>
-<a href="https://ash-in-shibuya.vercel.app/"><strong>▶ Play in your browser</strong></a>
-</td>
-</tr>
-</table>
+### Selected projects
 
-### Tools for AI developers
+| Project | Engineering focus |
+| :--- | :--- |
+| **[Guardian-Runtime](https://github.com/ashp15205/guardian-runtime)**<br>15,000+ PyPI downloads | A local FastAPI proxy that redacts credentials and enforces spending limits on LLM requests. Reduced output token costs by **40–70%**. |
+| **[Scankii](https://github.com/ashp15205/scankii)**<br>4,000+ PyPI downloads | Scans agent code and instructions for credential leaks, prompt injection and MCP supply-chain risks without executing them. **100% precision, 68.2% recall** on SkillLeakBench. |
+| **[KodeBattle](https://kodebattle.vercel.app/)**<br>React · Node.js · Socket.io | A 1v1 competitive coding platform with server-managed matchmaking, live match updates and Elo ratings. |
 
-| Project | What it does | Results |
-| :--- | :--- | :--- |
-| [**Guardian-Runtime**](https://github.com/ashp15205/guardian-runtime) | Blocks credential leaks and caps spending on LLM requests. | **15K+** PyPI downloads |
-| [**Scankii**](https://github.com/ashp15205/scankii) | Scans agent skills and MCP dependencies before deployment. | **4K+** PyPI downloads |
-| [**Vibe Coding Essentials**](https://github.com/ashp15205/vibe-coding-essentials) | Helps coding agents resume work with less context. | **19–45%** less context on Qwen 3 8B |
+[**Vibe Coding Essentials**](https://github.com/ashp15205/vibe-coding-essentials) · Guardrails and session recovery for AI coding agents
 
 <details>
 <summary><strong>Open source contributions</strong> · 6 projects</summary>
@@ -53,3 +38,5 @@ Walk across Scramble Crossing, catch the Yamanote Line or take a GT-R onto the e
   <img width="48%" src="./profile/stats.svg" alt="Ashish's GitHub Stats" />
   <img width="48%" src="https://streak-stats.demolab.com?user=ashp15205&hide_border=true&background=0d1117&ring=ff4d8d&fire=00f5d4&currStreakNum=ffffff&sideNums=e6edf3&currStreakLabel=ff4d8d&sideLabels=00f5d4&dates=8b949e" alt="GitHub Streak" />
 </p>
+
+<p align="center"><sub>Side project · <a href="https://ash-in-shibuya.vercel.app/">Play Ash in Shibuya ↗</a></sub></p>
