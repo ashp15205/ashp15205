@@ -19,9 +19,7 @@
 | :--- | :--- |
 | **[Guardian-Runtime](https://github.com/ashp15205/guardian-runtime)**<br>15,000+ PyPI downloads | A local FastAPI proxy that redacts credentials and enforces spending limits on LLM requests. Reduced output token costs by **40–70%**. |
 | **[Scankii](https://github.com/ashp15205/scankii)**<br>4,000+ PyPI downloads | Scans agent code and instructions for credential leaks, prompt injection and MCP supply-chain risks without executing them. **100% precision, 68.2% recall** on SkillLeakBench. |
-| **[KodeBattle](https://kodebattle.vercel.app/)**<br>React · Node.js · Socket.io | A 1v1 competitive coding platform with server-managed matchmaking, live match updates and Elo ratings. |
-
-[**Vibe Coding Essentials**](https://github.com/ashp15205/vibe-coding-essentials) · Guardrails and session recovery for AI coding agents
+| **[Vibe Coding Essentials](https://github.com/ashp15205/vibe-coding-essentials)**<br>AI coding agents | Helps coding agents resume work across sessions while keeping context small. Reduced context bloat by **19–45%** on Qwen 3 8B. |
 
 <details>
 <summary><strong>Open source contributions</strong> · 6 projects</summary>
